@@ -1005,3 +1005,8 @@ button.hud{width:100%;background:none;border:0;padding:0;color:inherit;text-alig
 .modal.full .grab{display:none}
 .modal.full .sheet-x{position:sticky;top:0;align-self:flex-end;z-index:2}
 .modal.full .sheet{border:0;outline:0}
+
+.px-fb{margin:10px 0 4px;padding:10px 12px;border-radius:12px;font-size:.95rem}
+.px-fb.ok{background:color-mix(in srgb,#2e9d5b 14%,transparent)}
+.px-fb.ko{background:color-mix(in srgb,#d4483b 14%,transparent)}
+.px-fb p{margin:4px 0 0}
