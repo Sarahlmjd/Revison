@@ -1010,3 +1010,6 @@ button.hud{width:100%;background:none;border:0;padding:0;color:inherit;text-alig
 .px-fb.ok{background:color-mix(in srgb,#2e9d5b 14%,transparent)}
 .px-fb.ko{background:color-mix(in srgb,#d4483b 14%,transparent)}
 .px-fb p{margin:4px 0 0}
+
+.qz-prop{margin:10px 0 14px;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,currentColor 6%,transparent);font-size:1.05rem;line-height:1.45}
+.qz-opts.vf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
