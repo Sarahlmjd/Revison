@@ -1015,3 +1015,14 @@ button.hud{width:100%;background:none;border:0;padding:0;color:inherit;text-alig
 .qz-opts.vf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 
 .px-stem,.px-s{white-space:pre-line}
+
+html.exam{--rose:#E6C068;--rose-d:#8F7841;--rose-c:#4A3E22;--red:#F2B8C6;--red-soft:#3A2A2F;--lav:#E6C068;--lav-d:#8F7841;--accent:#E6C068;--accent-ink:#1A1408;--accent-soft:#3A3120;--green:#E6C068;--green-soft:#332B1C}
+.exban{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;width:100%;text-align:left;margin:0 0 14px;padding:14px 16px;border-radius:var(--r);border:1px solid #6B5A2E;background:linear-gradient(135deg,#3A3120,#241F16);color:var(--ink);font:inherit;cursor:pointer}
+.exban b{font-family:var(--f-display);font-size:1.4rem;color:#E6C068}
+.exban span:last-child{flex-basis:100%;color:var(--muted);font-size:.9rem}
+.exban-k{font-size:.72rem;letter-spacing:.12em;font-weight:700;color:#E6C068}
+.exhead{padding:18px 16px;border-radius:var(--r);border:1px solid #6B5A2E;background:linear-gradient(135deg,#3A3120,#241F16);margin-bottom:14px}
+.exhead h2{font-family:var(--f-display);font-size:2rem;margin:4px 0;color:#E6C068}
+.excard{padding:14px 16px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);margin-bottom:10px}
+.excard h3{margin:0 0 6px;font-size:1.02rem}.excard p{margin:4px 0}.excard .btn{margin-top:10px;width:100%}
+.excard.off{opacity:.6}
