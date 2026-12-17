@@ -1026,3 +1026,10 @@ html.exam{--rose:#E6C068;--rose-d:#8F7841;--rose-c:#4A3E22;--red:#F2B8C6;--red-s
 .excard{padding:14px 16px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);margin-bottom:10px}
 .excard h3{margin:0 0 6px;font-size:1.02rem}.excard p{margin:4px 0}.excard .btn{margin-top:10px;width:100%}
 .excard.off{opacity:.6}
+.pg .pg-day{display:flex;gap:10px;padding:6px 0;border-top:1px solid rgba(0,0,0,.06);font-size:.88rem}
+.pg .pg-day>b{min-width:86px;font-weight:600}
+.pg ul{margin:0;padding:0;list-style:none}
+.pg .pg-s{opacity:.6;font-size:.8rem}
+.pg .pg-ok{opacity:.45}
+.pg .pg-late{color:var(--red)}
+.pg .pg-today>b{color:var(--accent)}
