@@ -1034,3 +1034,9 @@ html.exam{--rose:#E6C068;--rose-d:#8F7841;--rose-c:#4A3E22;--red:#F2B8C6;--red-s
 .pg .pg-late{color:var(--red)}
 .pg .pg-today>b{color:var(--accent)}
 .qkind{font-weight:600;opacity:.85}
+
+.redac details.rq{border-top:1px solid rgba(127,127,127,.25);padding:.5rem 0}
+.redac details.rq>summary{cursor:pointer;font-size:.92rem}
+.redac details.rp{margin:.5rem 0 0 .6rem}
+.redac details.rp>summary{cursor:pointer;font-size:.85rem;opacity:.8}
+.redac .rpts{opacity:.85}
