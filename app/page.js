@@ -66,7 +66,7 @@ function Login() {
           <input id="email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="prenom@exemple.fr" />
           <label htmlFor="pwd" className="muted">Mot de passe {mode === "signup" ? "(6 caractères minimum)" : ""}</label>
           <input id="pwd" type="password" required minLength={6} autoComplete={mode === "signup" ? "new-password" : "current-password"} value={pwd} onChange={(e) => setPwd(e.target.value)} />
-          <button className="btn primary big" disabled={busy}>{busy ? "UN INSTANT…" : mode === "signup" ? "CRÉER MON COMPTE" : "JOUER"}</button>
+          <button className="btn primary big" disabled={busy}>{busy ? "UN INSTANT…" : mode === "signup" ? "CRÉER MON COMPTE" : "ME CONNECTER"}</button>
           <button type="button" className="btn ghost" onClick={() => { setMode(mode === "signup" ? "login" : "signup"); setMsg(""); }}>
             {mode === "signup" ? "J'ai déjà un compte" : "Première fois ? Créer mon compte"}
           </button>
@@ -108,11 +108,9 @@ function AppShell({ user }) {
   return (
     <>
       <div className="wrap app">
-        <header className="appbar">
-          <h1>Mon plan de révision</h1>
-          <span id="saveState" className="save muted">chargement…</span>
-        </header>
-        {error ? <div className="warn">Impossible de charger tes données : {error}</div> : null}
+        <h1 className="sr">Mon plan de révision</h1>
+        <p id="saveState" className="savebar" role="status"></p>
+        {error ? <div className="warn" role="alert">Impossible de charger tes données. Vérifie ta connexion, puis <button className="linkbtn" onClick={() => location.reload()}>réessaie</button>.<br /><small>{error}</small></div> : null}
         <main id="main"><div className="skeleton" aria-hidden="true"><i></i><i></i><i></i></div></main>
       </div>
       <nav id="tabs" className="tabs" aria-label="Navigation"></nav>
