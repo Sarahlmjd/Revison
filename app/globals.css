@@ -1345,3 +1345,15 @@ html.offline body{padding-top:calc(44px + env(safe-area-inset-top,0px))}
 .gd-h{margin:0;padding:12px 14px;border-radius:14px;background:var(--accent-soft);line-height:1.5}
 .gd-end{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .gd-end li{display:flex;gap:10px;align-items:baseline}.gd-end li b{color:var(--sg-rev)}.gd-end li.gd-ok b{color:var(--sg-mai)}
+
+/* où j'en suis : questions vues et justes */
+.rd{display:flex;flex-direction:column;gap:8px;margin:4px 0 12px}
+.rd>p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0}.rd>p span{color:var(--muted);font-size:.86rem}
+.rd-bar{display:flex;height:10px;border-radius:99px;background:var(--sunk);overflow:hidden}
+.rd-bar i{display:block;height:100%}.rd-bar .rd-g{background:var(--sg-mai)}.rd-bar .rd-r{background:var(--sg-dec)}
+.rd-d summary{cursor:pointer;font-weight:700;font-size:.92rem;padding:8px 0;min-height:44px;display:flex;align-items:center}
+.rd-c{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 0;color:var(--ink);font:inherit}
+button.rd-c{cursor:pointer}.rd-c b{font-size:.94rem;line-height:1.3;font-weight:700}.rd-c .rd-bar,.rd-c small{grid-column:1/-1}.rd-c small{color:var(--muted);font-size:.84rem}
+.rd-c em,.rd-res em{font-style:normal;font-weight:700;font-size:.82rem;white-space:nowrap;color:var(--muted)}
+em.rd-ok{color:var(--sg-mai)!important}em.rd-mid{color:var(--sg-app)!important}em.rd-ko{color:var(--sg-dec)!important}
+.rd-res{padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.rd-res small{color:var(--muted)}.rd-res p.small{display:block}
