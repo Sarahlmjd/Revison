@@ -1313,7 +1313,7 @@ html.offline body{padding-top:calc(44px + env(safe-area-inset-top,0px))}
 .fr-l b{font-size:1.02rem}.fr-l span{color:var(--ink);opacity:.86;line-height:1.4}
 
 /* trois familles : cours, QCM, entraînement partiel */
-.fam-cours{--fc:#8FB8FF}.fam-qcm{--fc:#93D9B5}.fam-px{--fc:#F5BE85}
+.fam-cours{--fc:#8FB8FF}.fam-fb{--fc:#EDE6DA}.fam-qcm{--fc:#93D9B5}.fam-gd{--fc:#EBDD8E}.fam-px{--fc:#F5BE85}.fam-rd{--fc:#D3B0F5}
 .fam{border:1.5px solid color-mix(in srgb,var(--fc) 45%,var(--line));border-radius:20px;overflow:hidden;background:color-mix(in srgb,var(--fc) 5%,var(--bg))}
 .fam>header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--fc);color:#141012}
 .fam>header h3{margin:0;font-size:1.12rem;font-weight:800;line-height:1.2;color:inherit}
